@@ -1,0 +1,11 @@
+{
+  "text": "you have a black heart",
+  "is_hate": false,
+  "label": "normal",
+  "severity_score": "low",
+  "explanation": [
+    "black",
+    "heart",
+    "have"
+  ]
+}
